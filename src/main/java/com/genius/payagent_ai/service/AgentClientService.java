@@ -14,7 +14,7 @@ import java.util.Map;
 @Service
 public class AgentClientService {
 
-    private static final String AGENT_BASE = "https://payagent-ai-agent.onrender.com";
+    private static final String AGENT_BASE = "https://payagent-ai-agent-ohuv.onrender.com";
 
     private final RestTemplate restTemplate;
 
